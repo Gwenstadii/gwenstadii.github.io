@@ -81,9 +81,6 @@
 
 <div class="openreview-card">
 <h3>投稿信息</h3>
-<figure>
-<img src="static/assets/img/propel-vla/openreview.png" alt="OpenReview 投稿页截图：标题 PropelVLA、作者、提交日期 2026-11-06、CVPR 2027 Conference Submission 徽标、Subject Area、Keywords 与摘要" loading="lazy" />
-</figure>
 <p class="openreview-table-title">OpenReview 页面上的公开元数据</p>
 <div class="result-table-wrap" role="region" tabindex="0" aria-label="投稿元数据，窄屏可横向滚动">
 <table class="result-table openreview-table">
@@ -97,6 +94,28 @@
 </table>
 </div>
 </div>
+
+#### ICL BENCH
+
+<article class="icl-bench-overview" aria-labelledby="icl-bench-title">
+<h3 id="icl-bench-title">ICL BENCH：面向机器人操作的上下文学习研究</h3>
+<p>研究机器人能否通过观看一段<strong>人类第一视角示范上下文</strong>，在<strong>不更新模型参数</strong>的情况下完成训练中未见过的操作任务，充分发挥模型的上下文学习（ICL）能力。</p>
+</article>
+
+<details class="publication-details research-details">
+<summary>方法与实验详情</summary>
+<div class="publication-detail-body">
+<section class="research-study">
+<h4>人类示范与机器人轨迹配对</h4>
+<p>自主设计 bridge 模块，将人类视频与机器人执行轨迹配对。配对优先按照<strong>完整任务的目标和结果</strong>对齐；缺少同任务样本时，再对齐「拿起杯子」「打开抽屉」等共同技能。</p>
+<p>训练中，<strong>人类视频提供视觉提示</strong>，<strong>机器人轨迹提供执行监督</strong>。</p>
+</section>
+<section class="research-study">
+<h4>共享动作空间桥接</h4>
+<p>不采用传统的 Pixel-space Bridge，而是设计一种类似 JEV-WAM 的 <strong>Shared Action Space</strong> 进行跨域桥接，以共享动作表示连接人类示范与机器人行为。</p>
+</section>
+</div>
+</details>
 
 #### 进行中
 
