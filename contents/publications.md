@@ -86,7 +86,6 @@
 <table class="result-table openreview-table">
 <tbody>
 <tr><th scope="row">标题</th><td>PropelVLA: Prototype-Anchored Parameter-Efficient Lifelong Adaptation for Vision-Language-Action Models</td></tr>
-<tr><th scope="row">作者</th><td>Zhanxiang Li, Taozhi Yang, <strong>彭圣迪（Shengdi Peng）</strong>, Huaidong Zhang（华南理工大学）</td></tr>
 <tr><th scope="row">投稿</th><td>CVPR 2027 Conference Submission · 提交于 2026 年 11 月 6 日</td></tr>
 <tr><th scope="row">研究与关键词</th><td>Physical AI: World Models, VLA, Planning, Simulation；vision-language-action models, continual learning, lifelong robot learning, parameter-efficient fine-tuning, low-rank adaptation, experience replay, robotic manipulation</td></tr>
 <tr><th scope="row">摘要要点</th><td>参数高效的 VLA 终身适配框架：任务路由的共享-专用适配（TRSSA）＋ 动作条件原型回放（ACPR）；在四种 VLA 主干与 LIBERO / RoboTwin2.0 上优于均匀回放 4.0–33.5 个百分点，八阶段真机实验最终成功率 66.3%（均匀回放 55.6%）。</td></tr>
